@@ -4,6 +4,18 @@ This repository provides the PyTorch CUDA implementation of **Cross-Fitted Disam
 
 CroFiD learns feature-only multi-view kernels, combines graph and classifier evidence, and disambiguates candidate labels using reference models that exclude each protected group. A final kernel classifier is fitted to the resulting soft labels. The implementation uses double-precision tensors and a Nyström kernel solver. The public API and experiment entry points require an available CUDA device.
 
+The source code and datasets are in [`CroFiD/`](CroFiD/). Three large CCV feature files use [Git LFS](https://git-lfs.com/). Install Git LFS and retrieve the complete dataset files before running the experiments:
+
+```bash
+git lfs install
+git clone https://github.com/multiviewPLL/CroFid.git
+cd CroFid
+git lfs pull
+cd CroFiD
+```
+
+Run the installation and experiment commands below from this `CroFiD/` directory.
+
 ## 1. Installation
 
 The experiment environment uses Python **3.12**, a CUDA-capable NVIDIA GPU and a compatible driver. The recorded software configuration is PyTorch **2.10.0+cu128**, NumPy **1.26.4**, SciPy **1.17.1** and scikit-learn **1.8.0**; dependency versions are listed in `requirements.txt`. 
@@ -17,7 +29,7 @@ python -c "import torch; print(torch.__version__); print(torch.cuda.is_available
 
 ## 2. Datasets
 
-The full archive includes **101 input arrays**, shared across **55 settings**. Each dataset has its own named directory. Feature files are named `view1.npy`, `view2.npy`, etc., 
+The `CroFiD/data/datasets/` directory includes **101 input arrays**, shared across **55 settings**. Each dataset has its own named directory. Feature files are named `view1.npy`, `view2.npy`, etc., 
 
 For the six datasets with generated candidate settings, the layout is:
 

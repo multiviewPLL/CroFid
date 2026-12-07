@@ -1,0 +1,1970 @@
+{
+  "schema_version": 2,
+  "description": "Input datasets and fixed experiment settings. Dataset names and shared view dimensions follow the manuscript.",
+  "dataset_names": [
+    "Scene15",
+    "CCV",
+    "Mfeat",
+    "MSRCv1",
+    "100Leaves",
+    "AVE",
+    "Lostnew",
+    "MSRC2new",
+    "WhichDog",
+    "YahooNews50",
+    "YahooNews100"
+  ],
+  "configs": [
+    {
+      "id": 0,
+      "table": "III",
+      "dataset": "100Leaves",
+      "r": 1,
+      "p": 0.3,
+      "n": 1600,
+      "views": 3,
+      "dimensions": [
+        64,
+        64,
+        64
+      ],
+      "concat_dimensions": 192,
+      "classes": 100,
+      "n_ambiguous": 480,
+      "min_class_count": 16,
+      "feature_bytes": 1229184,
+      "files": {
+        "view1.npy": "3466e0ceaeef8d136e12115bedad0097ce0444a6f3d40ece0aab2626e27329a3",
+        "view2.npy": "32c205f792a7b62aa5ca500b3b80fb7d4eac32c3f47127068c0939abec615635",
+        "view3.npy": "3e6cc87d97f051a2156c436e212cc59d2501617b9c1cbe9e27beb41aa34f1c57",
+        "partialY.npy": "d48dfb597aed5a1c385ba5eb9dcb8d52f8be4a873a070407e9fe1ecba6cdc656",
+        "true_labels.npy": "0f60c3b04b5aeb91746bb7f96a6c61fe8bca28987a6f4c5fc6748ca2c5a8292f"
+      },
+      "paths": {
+        "view1.npy": "100Leaves/view1.npy",
+        "view2.npy": "100Leaves/view2.npy",
+        "view3.npy": "100Leaves/view3.npy",
+        "partialY.npy": "100Leaves/candidates/r1_p0.3.npy",
+        "true_labels.npy": "100Leaves/true_labels.npy"
+      }
+    },
+    {
+      "id": 1,
+      "table": "III",
+      "dataset": "100Leaves",
+      "r": 1,
+      "p": 0.5,
+      "n": 1600,
+      "views": 3,
+      "dimensions": [
+        64,
+        64,
+        64
+      ],
+      "concat_dimensions": 192,
+      "classes": 100,
+      "n_ambiguous": 800,
+      "min_class_count": 16,
+      "feature_bytes": 1229184,
+      "files": {
+        "view1.npy": "3466e0ceaeef8d136e12115bedad0097ce0444a6f3d40ece0aab2626e27329a3",
+        "view2.npy": "32c205f792a7b62aa5ca500b3b80fb7d4eac32c3f47127068c0939abec615635",
+        "view3.npy": "3e6cc87d97f051a2156c436e212cc59d2501617b9c1cbe9e27beb41aa34f1c57",
+        "partialY.npy": "fc2cca75adf622bba4dcd954ec07f61e374d668437fb866d26bd42fc3c1de13a",
+        "true_labels.npy": "0f60c3b04b5aeb91746bb7f96a6c61fe8bca28987a6f4c5fc6748ca2c5a8292f"
+      },
+      "paths": {
+        "view1.npy": "100Leaves/view1.npy",
+        "view2.npy": "100Leaves/view2.npy",
+        "view3.npy": "100Leaves/view3.npy",
+        "partialY.npy": "100Leaves/candidates/r1_p0.5.npy",
+        "true_labels.npy": "100Leaves/true_labels.npy"
+      }
+    },
+    {
+      "id": 2,
+      "table": "III",
+      "dataset": "100Leaves",
+      "r": 2,
+      "p": 0.3,
+      "n": 1600,
+      "views": 3,
+      "dimensions": [
+        64,
+        64,
+        64
+      ],
+      "concat_dimensions": 192,
+      "classes": 100,
+      "n_ambiguous": 480,
+      "min_class_count": 16,
+      "feature_bytes": 1229184,
+      "files": {
+        "view1.npy": "3466e0ceaeef8d136e12115bedad0097ce0444a6f3d40ece0aab2626e27329a3",
+        "view2.npy": "32c205f792a7b62aa5ca500b3b80fb7d4eac32c3f47127068c0939abec615635",
+        "view3.npy": "3e6cc87d97f051a2156c436e212cc59d2501617b9c1cbe9e27beb41aa34f1c57",
+        "partialY.npy": "ddb623a830d8882d13fc964c813f6336445ae807e9b4a2a5f6b847246081aab3",
+        "true_labels.npy": "0f60c3b04b5aeb91746bb7f96a6c61fe8bca28987a6f4c5fc6748ca2c5a8292f"
+      },
+      "paths": {
+        "view1.npy": "100Leaves/view1.npy",
+        "view2.npy": "100Leaves/view2.npy",
+        "view3.npy": "100Leaves/view3.npy",
+        "partialY.npy": "100Leaves/candidates/r2_p0.3.npy",
+        "true_labels.npy": "100Leaves/true_labels.npy"
+      }
+    },
+    {
+      "id": 3,
+      "table": "III",
+      "dataset": "100Leaves",
+      "r": 2,
+      "p": 0.5,
+      "n": 1600,
+      "views": 3,
+      "dimensions": [
+        64,
+        64,
+        64
+      ],
+      "concat_dimensions": 192,
+      "classes": 100,
+      "n_ambiguous": 800,
+      "min_class_count": 16,
+      "feature_bytes": 1229184,
+      "files": {
+        "view1.npy": "3466e0ceaeef8d136e12115bedad0097ce0444a6f3d40ece0aab2626e27329a3",
+        "view2.npy": "32c205f792a7b62aa5ca500b3b80fb7d4eac32c3f47127068c0939abec615635",
+        "view3.npy": "3e6cc87d97f051a2156c436e212cc59d2501617b9c1cbe9e27beb41aa34f1c57",
+        "partialY.npy": "cdef1f96236c44fa719701a47331d59263b9134ca5c0779820680d3c2db21253",
+        "true_labels.npy": "0f60c3b04b5aeb91746bb7f96a6c61fe8bca28987a6f4c5fc6748ca2c5a8292f"
+      },
+      "paths": {
+        "view1.npy": "100Leaves/view1.npy",
+        "view2.npy": "100Leaves/view2.npy",
+        "view3.npy": "100Leaves/view3.npy",
+        "partialY.npy": "100Leaves/candidates/r2_p0.5.npy",
+        "true_labels.npy": "100Leaves/true_labels.npy"
+      }
+    },
+    {
+      "id": 4,
+      "table": "III",
+      "dataset": "100Leaves",
+      "r": 3,
+      "p": 0.3,
+      "n": 1600,
+      "views": 3,
+      "dimensions": [
+        64,
+        64,
+        64
+      ],
+      "concat_dimensions": 192,
+      "classes": 100,
+      "n_ambiguous": 480,
+      "min_class_count": 16,
+      "feature_bytes": 1229184,
+      "files": {
+        "view1.npy": "3466e0ceaeef8d136e12115bedad0097ce0444a6f3d40ece0aab2626e27329a3",
+        "view2.npy": "32c205f792a7b62aa5ca500b3b80fb7d4eac32c3f47127068c0939abec615635",
+        "view3.npy": "3e6cc87d97f051a2156c436e212cc59d2501617b9c1cbe9e27beb41aa34f1c57",
+        "partialY.npy": "6de4ec0ec75d5372c428edce729966a1a50a0d3756c11f8f20fce56f6d0fd54e",
+        "true_labels.npy": "0f60c3b04b5aeb91746bb7f96a6c61fe8bca28987a6f4c5fc6748ca2c5a8292f"
+      },
+      "paths": {
+        "view1.npy": "100Leaves/view1.npy",
+        "view2.npy": "100Leaves/view2.npy",
+        "view3.npy": "100Leaves/view3.npy",
+        "partialY.npy": "100Leaves/candidates/r3_p0.3.npy",
+        "true_labels.npy": "100Leaves/true_labels.npy"
+      }
+    },
+    {
+      "id": 5,
+      "table": "III",
+      "dataset": "100Leaves",
+      "r": 3,
+      "p": 0.5,
+      "n": 1600,
+      "views": 3,
+      "dimensions": [
+        64,
+        64,
+        64
+      ],
+      "concat_dimensions": 192,
+      "classes": 100,
+      "n_ambiguous": 800,
+      "min_class_count": 16,
+      "feature_bytes": 1229184,
+      "files": {
+        "view1.npy": "3466e0ceaeef8d136e12115bedad0097ce0444a6f3d40ece0aab2626e27329a3",
+        "view2.npy": "32c205f792a7b62aa5ca500b3b80fb7d4eac32c3f47127068c0939abec615635",
+        "view3.npy": "3e6cc87d97f051a2156c436e212cc59d2501617b9c1cbe9e27beb41aa34f1c57",
+        "partialY.npy": "7c0a37ad6c322efff50feb96c1321514fa89a42450d49c9640f9bf283b78aeb5",
+        "true_labels.npy": "0f60c3b04b5aeb91746bb7f96a6c61fe8bca28987a6f4c5fc6748ca2c5a8292f"
+      },
+      "paths": {
+        "view1.npy": "100Leaves/view1.npy",
+        "view2.npy": "100Leaves/view2.npy",
+        "view3.npy": "100Leaves/view3.npy",
+        "partialY.npy": "100Leaves/candidates/r3_p0.5.npy",
+        "true_labels.npy": "100Leaves/true_labels.npy"
+      }
+    },
+    {
+      "id": 6,
+      "table": "III",
+      "dataset": "AVE",
+      "r": 1,
+      "p": 0.3,
+      "n": 3267,
+      "views": 4,
+      "dimensions": [
+        128,
+        128,
+        512,
+        512
+      ],
+      "concat_dimensions": 1280,
+      "classes": 28,
+      "n_ambiguous": 980,
+      "min_class_count": 48,
+      "feature_bytes": 16727552,
+      "files": {
+        "view1.npy": "ab6c7c96d70cef39f157f3a10e87834f15a63b8890f88a96d89b56321556caeb",
+        "view2.npy": "5b3856a18c594be9760e98b8943718b814578a48b3864b9ce0cb489ad67b9bae",
+        "view3.npy": "23a6b5c82f58217a86362114eadef19c9436e1c03987ec465fe8e680b23dc74f",
+        "view4.npy": "25fce45bf765351d431631b2dcde879acd4d280d1e029961e4843cfa12d4bade",
+        "partialY.npy": "d67c756d0033e2ad032236bda4f6fb490244ed37c2dcfa19925feae78984f6b8",
+        "true_labels.npy": "d93a97ff2209ecbfb05ae038d685a23f5f8f411928c6c6a3b639c1aba29302b7"
+      },
+      "paths": {
+        "view1.npy": "AVE/view1.npy",
+        "view2.npy": "AVE/view2.npy",
+        "view3.npy": "AVE/view3.npy",
+        "view4.npy": "AVE/view4.npy",
+        "partialY.npy": "AVE/candidates/r1_p0.3.npy",
+        "true_labels.npy": "AVE/true_labels.npy"
+      }
+    },
+    {
+      "id": 7,
+      "table": "III",
+      "dataset": "AVE",
+      "r": 1,
+      "p": 0.5,
+      "n": 3267,
+      "views": 4,
+      "dimensions": [
+        128,
+        128,
+        512,
+        512
+      ],
+      "concat_dimensions": 1280,
+      "classes": 28,
+      "n_ambiguous": 1633,
+      "min_class_count": 48,
+      "feature_bytes": 16727552,
+      "files": {
+        "view1.npy": "ab6c7c96d70cef39f157f3a10e87834f15a63b8890f88a96d89b56321556caeb",
+        "view2.npy": "5b3856a18c594be9760e98b8943718b814578a48b3864b9ce0cb489ad67b9bae",
+        "view3.npy": "23a6b5c82f58217a86362114eadef19c9436e1c03987ec465fe8e680b23dc74f",
+        "view4.npy": "25fce45bf765351d431631b2dcde879acd4d280d1e029961e4843cfa12d4bade",
+        "partialY.npy": "056e1f1a4b7d8e1f3cfb846235c6db74eb750b4b4e45082dc70370fad001006c",
+        "true_labels.npy": "d93a97ff2209ecbfb05ae038d685a23f5f8f411928c6c6a3b639c1aba29302b7"
+      },
+      "paths": {
+        "view1.npy": "AVE/view1.npy",
+        "view2.npy": "AVE/view2.npy",
+        "view3.npy": "AVE/view3.npy",
+        "view4.npy": "AVE/view4.npy",
+        "partialY.npy": "AVE/candidates/r1_p0.5.npy",
+        "true_labels.npy": "AVE/true_labels.npy"
+      }
+    },
+    {
+      "id": 8,
+      "table": "III",
+      "dataset": "AVE",
+      "r": 2,
+      "p": 0.3,
+      "n": 3267,
+      "views": 4,
+      "dimensions": [
+        128,
+        128,
+        512,
+        512
+      ],
+      "concat_dimensions": 1280,
+      "classes": 28,
+      "n_ambiguous": 980,
+      "min_class_count": 48,
+      "feature_bytes": 16727552,
+      "files": {
+        "view1.npy": "ab6c7c96d70cef39f157f3a10e87834f15a63b8890f88a96d89b56321556caeb",
+        "view2.npy": "5b3856a18c594be9760e98b8943718b814578a48b3864b9ce0cb489ad67b9bae",
+        "view3.npy": "23a6b5c82f58217a86362114eadef19c9436e1c03987ec465fe8e680b23dc74f",
+        "view4.npy": "25fce45bf765351d431631b2dcde879acd4d280d1e029961e4843cfa12d4bade",
+        "partialY.npy": "ae4237ee6bea80837c7f1c40b6d6fcc07e8ce3ded2c43c74d5ff906f1a3f3797",
+        "true_labels.npy": "d93a97ff2209ecbfb05ae038d685a23f5f8f411928c6c6a3b639c1aba29302b7"
+      },
+      "paths": {
+        "view1.npy": "AVE/view1.npy",
+        "view2.npy": "AVE/view2.npy",
+        "view3.npy": "AVE/view3.npy",
+        "view4.npy": "AVE/view4.npy",
+        "partialY.npy": "AVE/candidates/r2_p0.3.npy",
+        "true_labels.npy": "AVE/true_labels.npy"
+      }
+    },
+    {
+      "id": 9,
+      "table": "III",
+      "dataset": "AVE",
+      "r": 2,
+      "p": 0.5,
+      "n": 3267,
+      "views": 4,
+      "dimensions": [
+        128,
+        128,
+        512,
+        512
+      ],
+      "concat_dimensions": 1280,
+      "classes": 28,
+      "n_ambiguous": 1633,
+      "min_class_count": 48,
+      "feature_bytes": 16727552,
+      "files": {
+        "view1.npy": "ab6c7c96d70cef39f157f3a10e87834f15a63b8890f88a96d89b56321556caeb",
+        "view2.npy": "5b3856a18c594be9760e98b8943718b814578a48b3864b9ce0cb489ad67b9bae",
+        "view3.npy": "23a6b5c82f58217a86362114eadef19c9436e1c03987ec465fe8e680b23dc74f",
+        "view4.npy": "25fce45bf765351d431631b2dcde879acd4d280d1e029961e4843cfa12d4bade",
+        "partialY.npy": "dcaf24cc1e19ae58e2e5ce45ef75cc0b4bfd878c0daf9bc66a2aaf3939a70746",
+        "true_labels.npy": "d93a97ff2209ecbfb05ae038d685a23f5f8f411928c6c6a3b639c1aba29302b7"
+      },
+      "paths": {
+        "view1.npy": "AVE/view1.npy",
+        "view2.npy": "AVE/view2.npy",
+        "view3.npy": "AVE/view3.npy",
+        "view4.npy": "AVE/view4.npy",
+        "partialY.npy": "AVE/candidates/r2_p0.5.npy",
+        "true_labels.npy": "AVE/true_labels.npy"
+      }
+    },
+    {
+      "id": 10,
+      "table": "III",
+      "dataset": "AVE",
+      "r": 3,
+      "p": 0.3,
+      "n": 3267,
+      "views": 4,
+      "dimensions": [
+        128,
+        128,
+        512,
+        512
+      ],
+      "concat_dimensions": 1280,
+      "classes": 28,
+      "n_ambiguous": 980,
+      "min_class_count": 48,
+      "feature_bytes": 16727552,
+      "files": {
+        "view1.npy": "ab6c7c96d70cef39f157f3a10e87834f15a63b8890f88a96d89b56321556caeb",
+        "view2.npy": "5b3856a18c594be9760e98b8943718b814578a48b3864b9ce0cb489ad67b9bae",
+        "view3.npy": "23a6b5c82f58217a86362114eadef19c9436e1c03987ec465fe8e680b23dc74f",
+        "view4.npy": "25fce45bf765351d431631b2dcde879acd4d280d1e029961e4843cfa12d4bade",
+        "partialY.npy": "e57ea414fa7e4be4bc173ddd7c19d8e2ed4b4c43c94f891362bc0309e8f8e3e0",
+        "true_labels.npy": "d93a97ff2209ecbfb05ae038d685a23f5f8f411928c6c6a3b639c1aba29302b7"
+      },
+      "paths": {
+        "view1.npy": "AVE/view1.npy",
+        "view2.npy": "AVE/view2.npy",
+        "view3.npy": "AVE/view3.npy",
+        "view4.npy": "AVE/view4.npy",
+        "partialY.npy": "AVE/candidates/r3_p0.3.npy",
+        "true_labels.npy": "AVE/true_labels.npy"
+      }
+    },
+    {
+      "id": 11,
+      "table": "III",
+      "dataset": "AVE",
+      "r": 3,
+      "p": 0.5,
+      "n": 3267,
+      "views": 4,
+      "dimensions": [
+        128,
+        128,
+        512,
+        512
+      ],
+      "concat_dimensions": 1280,
+      "classes": 28,
+      "n_ambiguous": 1633,
+      "min_class_count": 48,
+      "feature_bytes": 16727552,
+      "files": {
+        "view1.npy": "ab6c7c96d70cef39f157f3a10e87834f15a63b8890f88a96d89b56321556caeb",
+        "view2.npy": "5b3856a18c594be9760e98b8943718b814578a48b3864b9ce0cb489ad67b9bae",
+        "view3.npy": "23a6b5c82f58217a86362114eadef19c9436e1c03987ec465fe8e680b23dc74f",
+        "view4.npy": "25fce45bf765351d431631b2dcde879acd4d280d1e029961e4843cfa12d4bade",
+        "partialY.npy": "2861099210dad8598c44e747b5e2e541b74849b9eb36cdd778f517a1a9891881",
+        "true_labels.npy": "d93a97ff2209ecbfb05ae038d685a23f5f8f411928c6c6a3b639c1aba29302b7"
+      },
+      "paths": {
+        "view1.npy": "AVE/view1.npy",
+        "view2.npy": "AVE/view2.npy",
+        "view3.npy": "AVE/view3.npy",
+        "view4.npy": "AVE/view4.npy",
+        "partialY.npy": "AVE/candidates/r3_p0.5.npy",
+        "true_labels.npy": "AVE/true_labels.npy"
+      }
+    },
+    {
+      "id": 12,
+      "table": "III",
+      "dataset": "CCV",
+      "r": 1,
+      "p": 0.3,
+      "n": 6773,
+      "views": 3,
+      "dimensions": [
+        5000,
+        5000,
+        4000
+      ],
+      "concat_dimensions": 14000,
+      "classes": 20,
+      "n_ambiguous": 2031,
+      "min_class_count": 105,
+      "feature_bytes": 379288384,
+      "files": {
+        "view1.npy": "de32d307ba841d49a890708ee9e91906856e1ade49bdf722b17bc4cf6936dc00",
+        "view2.npy": "61df26ac9119e344b20eeaaf020dc57735e4e8f54007312ab30dfd7dcad8a8ab",
+        "view3.npy": "9c627c54bc8cb631ff6b3c0be4996f3aefb70f9a8bfefd81609ea9792343a0e8",
+        "partialY.npy": "8de24e81abe1b529b78a28a9c254265973a53130eea45244673e357440ed99c2",
+        "true_labels.npy": "82a0f346f2bdeb9f330560e31d1aa6cfa7c10695b91211192bd409a5e2b602be"
+      },
+      "paths": {
+        "view1.npy": "CCV/view1.npy",
+        "view2.npy": "CCV/view2.npy",
+        "view3.npy": "CCV/view3.npy",
+        "partialY.npy": "CCV/candidates/r1_p0.3.npy",
+        "true_labels.npy": "CCV/true_labels.npy"
+      }
+    },
+    {
+      "id": 13,
+      "table": "III",
+      "dataset": "CCV",
+      "r": 1,
+      "p": 0.5,
+      "n": 6773,
+      "views": 3,
+      "dimensions": [
+        5000,
+        5000,
+        4000
+      ],
+      "concat_dimensions": 14000,
+      "classes": 20,
+      "n_ambiguous": 3386,
+      "min_class_count": 105,
+      "feature_bytes": 379288384,
+      "files": {
+        "view1.npy": "de32d307ba841d49a890708ee9e91906856e1ade49bdf722b17bc4cf6936dc00",
+        "view2.npy": "61df26ac9119e344b20eeaaf020dc57735e4e8f54007312ab30dfd7dcad8a8ab",
+        "view3.npy": "9c627c54bc8cb631ff6b3c0be4996f3aefb70f9a8bfefd81609ea9792343a0e8",
+        "partialY.npy": "6c56f813ffc63750d8276f3016b4f57a4cb3f00616ca40d0303cd0ec2bc22f7b",
+        "true_labels.npy": "82a0f346f2bdeb9f330560e31d1aa6cfa7c10695b91211192bd409a5e2b602be"
+      },
+      "paths": {
+        "view1.npy": "CCV/view1.npy",
+        "view2.npy": "CCV/view2.npy",
+        "view3.npy": "CCV/view3.npy",
+        "partialY.npy": "CCV/candidates/r1_p0.5.npy",
+        "true_labels.npy": "CCV/true_labels.npy"
+      }
+    },
+    {
+      "id": 14,
+      "table": "III",
+      "dataset": "CCV",
+      "r": 2,
+      "p": 0.3,
+      "n": 6773,
+      "views": 3,
+      "dimensions": [
+        5000,
+        5000,
+        4000
+      ],
+      "concat_dimensions": 14000,
+      "classes": 20,
+      "n_ambiguous": 2031,
+      "min_class_count": 105,
+      "feature_bytes": 379288384,
+      "files": {
+        "view1.npy": "de32d307ba841d49a890708ee9e91906856e1ade49bdf722b17bc4cf6936dc00",
+        "view2.npy": "61df26ac9119e344b20eeaaf020dc57735e4e8f54007312ab30dfd7dcad8a8ab",
+        "view3.npy": "9c627c54bc8cb631ff6b3c0be4996f3aefb70f9a8bfefd81609ea9792343a0e8",
+        "partialY.npy": "5cc53b76bf6805c04a2a49cdf4176d3844420273169cd7a2d71a8eddffe7d92f",
+        "true_labels.npy": "82a0f346f2bdeb9f330560e31d1aa6cfa7c10695b91211192bd409a5e2b602be"
+      },
+      "paths": {
+        "view1.npy": "CCV/view1.npy",
+        "view2.npy": "CCV/view2.npy",
+        "view3.npy": "CCV/view3.npy",
+        "partialY.npy": "CCV/candidates/r2_p0.3.npy",
+        "true_labels.npy": "CCV/true_labels.npy"
+      }
+    },
+    {
+      "id": 15,
+      "table": "III",
+      "dataset": "CCV",
+      "r": 2,
+      "p": 0.5,
+      "n": 6773,
+      "views": 3,
+      "dimensions": [
+        5000,
+        5000,
+        4000
+      ],
+      "concat_dimensions": 14000,
+      "classes": 20,
+      "n_ambiguous": 3386,
+      "min_class_count": 105,
+      "feature_bytes": 379288384,
+      "files": {
+        "view1.npy": "de32d307ba841d49a890708ee9e91906856e1ade49bdf722b17bc4cf6936dc00",
+        "view2.npy": "61df26ac9119e344b20eeaaf020dc57735e4e8f54007312ab30dfd7dcad8a8ab",
+        "view3.npy": "9c627c54bc8cb631ff6b3c0be4996f3aefb70f9a8bfefd81609ea9792343a0e8",
+        "partialY.npy": "1794016247f581e2275df045a4f6e7433c0c60aa54dbd32c629da533d3b33031",
+        "true_labels.npy": "82a0f346f2bdeb9f330560e31d1aa6cfa7c10695b91211192bd409a5e2b602be"
+      },
+      "paths": {
+        "view1.npy": "CCV/view1.npy",
+        "view2.npy": "CCV/view2.npy",
+        "view3.npy": "CCV/view3.npy",
+        "partialY.npy": "CCV/candidates/r2_p0.5.npy",
+        "true_labels.npy": "CCV/true_labels.npy"
+      }
+    },
+    {
+      "id": 16,
+      "table": "III",
+      "dataset": "CCV",
+      "r": 3,
+      "p": 0.3,
+      "n": 6773,
+      "views": 3,
+      "dimensions": [
+        5000,
+        5000,
+        4000
+      ],
+      "concat_dimensions": 14000,
+      "classes": 20,
+      "n_ambiguous": 2031,
+      "min_class_count": 105,
+      "feature_bytes": 379288384,
+      "files": {
+        "view1.npy": "de32d307ba841d49a890708ee9e91906856e1ade49bdf722b17bc4cf6936dc00",
+        "view2.npy": "61df26ac9119e344b20eeaaf020dc57735e4e8f54007312ab30dfd7dcad8a8ab",
+        "view3.npy": "9c627c54bc8cb631ff6b3c0be4996f3aefb70f9a8bfefd81609ea9792343a0e8",
+        "partialY.npy": "3b332d23c8341d7495c9c9dc1df9b6c4043971579329fd28e74bcf6a1d530c3a",
+        "true_labels.npy": "82a0f346f2bdeb9f330560e31d1aa6cfa7c10695b91211192bd409a5e2b602be"
+      },
+      "paths": {
+        "view1.npy": "CCV/view1.npy",
+        "view2.npy": "CCV/view2.npy",
+        "view3.npy": "CCV/view3.npy",
+        "partialY.npy": "CCV/candidates/r3_p0.3.npy",
+        "true_labels.npy": "CCV/true_labels.npy"
+      }
+    },
+    {
+      "id": 17,
+      "table": "III",
+      "dataset": "CCV",
+      "r": 3,
+      "p": 0.5,
+      "n": 6773,
+      "views": 3,
+      "dimensions": [
+        5000,
+        5000,
+        4000
+      ],
+      "concat_dimensions": 14000,
+      "classes": 20,
+      "n_ambiguous": 3386,
+      "min_class_count": 105,
+      "feature_bytes": 379288384,
+      "files": {
+        "view1.npy": "de32d307ba841d49a890708ee9e91906856e1ade49bdf722b17bc4cf6936dc00",
+        "view2.npy": "61df26ac9119e344b20eeaaf020dc57735e4e8f54007312ab30dfd7dcad8a8ab",
+        "view3.npy": "9c627c54bc8cb631ff6b3c0be4996f3aefb70f9a8bfefd81609ea9792343a0e8",
+        "partialY.npy": "f4b903ba508f072869e92c35d7baf3f2c231ae20670ff0a24827165269d04062",
+        "true_labels.npy": "82a0f346f2bdeb9f330560e31d1aa6cfa7c10695b91211192bd409a5e2b602be"
+      },
+      "paths": {
+        "view1.npy": "CCV/view1.npy",
+        "view2.npy": "CCV/view2.npy",
+        "view3.npy": "CCV/view3.npy",
+        "partialY.npy": "CCV/candidates/r3_p0.5.npy",
+        "true_labels.npy": "CCV/true_labels.npy"
+      }
+    },
+    {
+      "id": 18,
+      "table": "III",
+      "dataset": "MSRCv1",
+      "r": 1,
+      "p": 0.3,
+      "n": 210,
+      "views": 6,
+      "dimensions": [
+        48,
+        100,
+        256,
+        210,
+        512,
+        1302
+      ],
+      "concat_dimensions": 2428,
+      "classes": 7,
+      "n_ambiguous": 63,
+      "min_class_count": 30,
+      "feature_bytes": 2040288,
+      "files": {
+        "view1.npy": "47e191c78506e2414b64ddcc5805d589f753626771e8afdb673f5e8f52bfe48d",
+        "view2.npy": "f359f4c910c3c03fec4fe11e04172b9981a3460823334fc0bef7d7310f54ec43",
+        "view3.npy": "54ab781aff6aed34f37e65570cce42907ee1fdb4923c8acebf44cdf367d3fb7b",
+        "view4.npy": "1beedbb8ee99d888e96ea3419e8ac9789abfbca3fc01ba5cd2d1a8d360c53596",
+        "view5.npy": "3ef3f2eda47e5e6324f027ee143839f3fe9ef1b61189f443b487993e21e4466d",
+        "view6.npy": "0f34cb1a71a5e66ce5fa3a35e6df9f8abd99b292ac6bccd01dc72ca54b7c9be1",
+        "partialY.npy": "8c7f2c41d4a1cec457d4792f2dc91373adbb71a9063f45049e0034d83cb71b74",
+        "true_labels.npy": "34e3f4c2610cde257329d7abf215b1de117b5af8042b28691d5478bb93607964"
+      },
+      "paths": {
+        "view1.npy": "MSRCv1/view1.npy",
+        "view2.npy": "MSRCv1/view2.npy",
+        "view3.npy": "MSRCv1/view3.npy",
+        "view4.npy": "MSRCv1/view4.npy",
+        "view5.npy": "MSRCv1/view5.npy",
+        "view6.npy": "MSRCv1/view6.npy",
+        "partialY.npy": "MSRCv1/candidates/r1_p0.3.npy",
+        "true_labels.npy": "MSRCv1/true_labels.npy"
+      }
+    },
+    {
+      "id": 19,
+      "table": "III",
+      "dataset": "MSRCv1",
+      "r": 1,
+      "p": 0.5,
+      "n": 210,
+      "views": 6,
+      "dimensions": [
+        48,
+        100,
+        256,
+        210,
+        512,
+        1302
+      ],
+      "concat_dimensions": 2428,
+      "classes": 7,
+      "n_ambiguous": 105,
+      "min_class_count": 30,
+      "feature_bytes": 2040288,
+      "files": {
+        "view1.npy": "47e191c78506e2414b64ddcc5805d589f753626771e8afdb673f5e8f52bfe48d",
+        "view2.npy": "f359f4c910c3c03fec4fe11e04172b9981a3460823334fc0bef7d7310f54ec43",
+        "view3.npy": "54ab781aff6aed34f37e65570cce42907ee1fdb4923c8acebf44cdf367d3fb7b",
+        "view4.npy": "1beedbb8ee99d888e96ea3419e8ac9789abfbca3fc01ba5cd2d1a8d360c53596",
+        "view5.npy": "3ef3f2eda47e5e6324f027ee143839f3fe9ef1b61189f443b487993e21e4466d",
+        "view6.npy": "0f34cb1a71a5e66ce5fa3a35e6df9f8abd99b292ac6bccd01dc72ca54b7c9be1",
+        "partialY.npy": "cb3ff447ea1d6fa61029606cbb3c7fe047c64d56dc97f58e8d118120de7bc5a0",
+        "true_labels.npy": "34e3f4c2610cde257329d7abf215b1de117b5af8042b28691d5478bb93607964"
+      },
+      "paths": {
+        "view1.npy": "MSRCv1/view1.npy",
+        "view2.npy": "MSRCv1/view2.npy",
+        "view3.npy": "MSRCv1/view3.npy",
+        "view4.npy": "MSRCv1/view4.npy",
+        "view5.npy": "MSRCv1/view5.npy",
+        "view6.npy": "MSRCv1/view6.npy",
+        "partialY.npy": "MSRCv1/candidates/r1_p0.5.npy",
+        "true_labels.npy": "MSRCv1/true_labels.npy"
+      }
+    },
+    {
+      "id": 20,
+      "table": "III",
+      "dataset": "MSRCv1",
+      "r": 2,
+      "p": 0.3,
+      "n": 210,
+      "views": 6,
+      "dimensions": [
+        48,
+        100,
+        256,
+        210,
+        512,
+        1302
+      ],
+      "concat_dimensions": 2428,
+      "classes": 7,
+      "n_ambiguous": 63,
+      "min_class_count": 30,
+      "feature_bytes": 2040288,
+      "files": {
+        "view1.npy": "47e191c78506e2414b64ddcc5805d589f753626771e8afdb673f5e8f52bfe48d",
+        "view2.npy": "f359f4c910c3c03fec4fe11e04172b9981a3460823334fc0bef7d7310f54ec43",
+        "view3.npy": "54ab781aff6aed34f37e65570cce42907ee1fdb4923c8acebf44cdf367d3fb7b",
+        "view4.npy": "1beedbb8ee99d888e96ea3419e8ac9789abfbca3fc01ba5cd2d1a8d360c53596",
+        "view5.npy": "3ef3f2eda47e5e6324f027ee143839f3fe9ef1b61189f443b487993e21e4466d",
+        "view6.npy": "0f34cb1a71a5e66ce5fa3a35e6df9f8abd99b292ac6bccd01dc72ca54b7c9be1",
+        "partialY.npy": "fdc301747d6201111369e59f8846a4f4ddab26dce022514d3d122f8e6a09e8cf",
+        "true_labels.npy": "34e3f4c2610cde257329d7abf215b1de117b5af8042b28691d5478bb93607964"
+      },
+      "paths": {
+        "view1.npy": "MSRCv1/view1.npy",
+        "view2.npy": "MSRCv1/view2.npy",
+        "view3.npy": "MSRCv1/view3.npy",
+        "view4.npy": "MSRCv1/view4.npy",
+        "view5.npy": "MSRCv1/view5.npy",
+        "view6.npy": "MSRCv1/view6.npy",
+        "partialY.npy": "MSRCv1/candidates/r2_p0.3.npy",
+        "true_labels.npy": "MSRCv1/true_labels.npy"
+      }
+    },
+    {
+      "id": 21,
+      "table": "III",
+      "dataset": "MSRCv1",
+      "r": 2,
+      "p": 0.5,
+      "n": 210,
+      "views": 6,
+      "dimensions": [
+        48,
+        100,
+        256,
+        210,
+        512,
+        1302
+      ],
+      "concat_dimensions": 2428,
+      "classes": 7,
+      "n_ambiguous": 105,
+      "min_class_count": 30,
+      "feature_bytes": 2040288,
+      "files": {
+        "view1.npy": "47e191c78506e2414b64ddcc5805d589f753626771e8afdb673f5e8f52bfe48d",
+        "view2.npy": "f359f4c910c3c03fec4fe11e04172b9981a3460823334fc0bef7d7310f54ec43",
+        "view3.npy": "54ab781aff6aed34f37e65570cce42907ee1fdb4923c8acebf44cdf367d3fb7b",
+        "view4.npy": "1beedbb8ee99d888e96ea3419e8ac9789abfbca3fc01ba5cd2d1a8d360c53596",
+        "view5.npy": "3ef3f2eda47e5e6324f027ee143839f3fe9ef1b61189f443b487993e21e4466d",
+        "view6.npy": "0f34cb1a71a5e66ce5fa3a35e6df9f8abd99b292ac6bccd01dc72ca54b7c9be1",
+        "partialY.npy": "f9377391be65f085892ee064382834dac30d95fdc2d3b075265d82a345954f28",
+        "true_labels.npy": "34e3f4c2610cde257329d7abf215b1de117b5af8042b28691d5478bb93607964"
+      },
+      "paths": {
+        "view1.npy": "MSRCv1/view1.npy",
+        "view2.npy": "MSRCv1/view2.npy",
+        "view3.npy": "MSRCv1/view3.npy",
+        "view4.npy": "MSRCv1/view4.npy",
+        "view5.npy": "MSRCv1/view5.npy",
+        "view6.npy": "MSRCv1/view6.npy",
+        "partialY.npy": "MSRCv1/candidates/r2_p0.5.npy",
+        "true_labels.npy": "MSRCv1/true_labels.npy"
+      }
+    },
+    {
+      "id": 22,
+      "table": "III",
+      "dataset": "MSRCv1",
+      "r": 3,
+      "p": 0.3,
+      "n": 210,
+      "views": 6,
+      "dimensions": [
+        48,
+        100,
+        256,
+        210,
+        512,
+        1302
+      ],
+      "concat_dimensions": 2428,
+      "classes": 7,
+      "n_ambiguous": 63,
+      "min_class_count": 30,
+      "feature_bytes": 2040288,
+      "files": {
+        "view1.npy": "47e191c78506e2414b64ddcc5805d589f753626771e8afdb673f5e8f52bfe48d",
+        "view2.npy": "f359f4c910c3c03fec4fe11e04172b9981a3460823334fc0bef7d7310f54ec43",
+        "view3.npy": "54ab781aff6aed34f37e65570cce42907ee1fdb4923c8acebf44cdf367d3fb7b",
+        "view4.npy": "1beedbb8ee99d888e96ea3419e8ac9789abfbca3fc01ba5cd2d1a8d360c53596",
+        "view5.npy": "3ef3f2eda47e5e6324f027ee143839f3fe9ef1b61189f443b487993e21e4466d",
+        "view6.npy": "0f34cb1a71a5e66ce5fa3a35e6df9f8abd99b292ac6bccd01dc72ca54b7c9be1",
+        "partialY.npy": "bc853fff2185e532c36ff6dab72c9164557fe1e099b65477b6095ca7cd4da58d",
+        "true_labels.npy": "34e3f4c2610cde257329d7abf215b1de117b5af8042b28691d5478bb93607964"
+      },
+      "paths": {
+        "view1.npy": "MSRCv1/view1.npy",
+        "view2.npy": "MSRCv1/view2.npy",
+        "view3.npy": "MSRCv1/view3.npy",
+        "view4.npy": "MSRCv1/view4.npy",
+        "view5.npy": "MSRCv1/view5.npy",
+        "view6.npy": "MSRCv1/view6.npy",
+        "partialY.npy": "MSRCv1/candidates/r3_p0.3.npy",
+        "true_labels.npy": "MSRCv1/true_labels.npy"
+      }
+    },
+    {
+      "id": 23,
+      "table": "III",
+      "dataset": "MSRCv1",
+      "r": 3,
+      "p": 0.5,
+      "n": 210,
+      "views": 6,
+      "dimensions": [
+        48,
+        100,
+        256,
+        210,
+        512,
+        1302
+      ],
+      "concat_dimensions": 2428,
+      "classes": 7,
+      "n_ambiguous": 105,
+      "min_class_count": 30,
+      "feature_bytes": 2040288,
+      "files": {
+        "view1.npy": "47e191c78506e2414b64ddcc5805d589f753626771e8afdb673f5e8f52bfe48d",
+        "view2.npy": "f359f4c910c3c03fec4fe11e04172b9981a3460823334fc0bef7d7310f54ec43",
+        "view3.npy": "54ab781aff6aed34f37e65570cce42907ee1fdb4923c8acebf44cdf367d3fb7b",
+        "view4.npy": "1beedbb8ee99d888e96ea3419e8ac9789abfbca3fc01ba5cd2d1a8d360c53596",
+        "view5.npy": "3ef3f2eda47e5e6324f027ee143839f3fe9ef1b61189f443b487993e21e4466d",
+        "view6.npy": "0f34cb1a71a5e66ce5fa3a35e6df9f8abd99b292ac6bccd01dc72ca54b7c9be1",
+        "partialY.npy": "aa155afbe65151fab0072bcd2b7ae867557788b5660f3a95113e2a2ca137dc1c",
+        "true_labels.npy": "34e3f4c2610cde257329d7abf215b1de117b5af8042b28691d5478bb93607964"
+      },
+      "paths": {
+        "view1.npy": "MSRCv1/view1.npy",
+        "view2.npy": "MSRCv1/view2.npy",
+        "view3.npy": "MSRCv1/view3.npy",
+        "view4.npy": "MSRCv1/view4.npy",
+        "view5.npy": "MSRCv1/view5.npy",
+        "view6.npy": "MSRCv1/view6.npy",
+        "partialY.npy": "MSRCv1/candidates/r3_p0.5.npy",
+        "true_labels.npy": "MSRCv1/true_labels.npy"
+      }
+    },
+    {
+      "id": 24,
+      "table": "III",
+      "dataset": "Mfeat",
+      "r": 1,
+      "p": 0.3,
+      "n": 2000,
+      "views": 6,
+      "dimensions": [
+        216,
+        76,
+        64,
+        6,
+        240,
+        47
+      ],
+      "concat_dimensions": 649,
+      "classes": 10,
+      "n_ambiguous": 600,
+      "min_class_count": 200,
+      "feature_bytes": 5192768,
+      "files": {
+        "view1.npy": "92a71466dbd801187a54949d4e9c2516cf05f07ef7e65359d974c2ebaf3045bb",
+        "view2.npy": "ab285cfd2c514a731a6f4ea0ac5eeea23e9100de22b8a2177dd18adb1ba2f3ed",
+        "view3.npy": "aa510e8386d35fee09acd0f0fbd5d1823f248dcd3df8a43fa21c390070b81e4f",
+        "view4.npy": "7283a831a9e2b6423c8722c9eac061d249acd1e03c8b8d7682232503e3b287e2",
+        "view5.npy": "2310f799e89adacb1569ce807dca83242fab4f1a0ca62b4cc765ac80aca62132",
+        "view6.npy": "75a52e95139c4501445bc43c9d37803cf395016f1e04ffd28979141c347832a6",
+        "partialY.npy": "e69431d439553a4c4153d70d20a6082abe2de820fe6933ced65ad5eccf1e8ab4",
+        "true_labels.npy": "3ed441e994fc31ebc6698b584e0c339185f346ac6c14028bef7733bfa1c9751b"
+      },
+      "paths": {
+        "view1.npy": "Mfeat/view1.npy",
+        "view2.npy": "Mfeat/view2.npy",
+        "view3.npy": "Mfeat/view3.npy",
+        "view4.npy": "Mfeat/view4.npy",
+        "view5.npy": "Mfeat/view5.npy",
+        "view6.npy": "Mfeat/view6.npy",
+        "partialY.npy": "Mfeat/candidates/r1_p0.3.npy",
+        "true_labels.npy": "Mfeat/true_labels.npy"
+      }
+    },
+    {
+      "id": 25,
+      "table": "III",
+      "dataset": "Mfeat",
+      "r": 1,
+      "p": 0.5,
+      "n": 2000,
+      "views": 6,
+      "dimensions": [
+        216,
+        76,
+        64,
+        6,
+        240,
+        47
+      ],
+      "concat_dimensions": 649,
+      "classes": 10,
+      "n_ambiguous": 1000,
+      "min_class_count": 200,
+      "feature_bytes": 5192768,
+      "files": {
+        "view1.npy": "92a71466dbd801187a54949d4e9c2516cf05f07ef7e65359d974c2ebaf3045bb",
+        "view2.npy": "ab285cfd2c514a731a6f4ea0ac5eeea23e9100de22b8a2177dd18adb1ba2f3ed",
+        "view3.npy": "aa510e8386d35fee09acd0f0fbd5d1823f248dcd3df8a43fa21c390070b81e4f",
+        "view4.npy": "7283a831a9e2b6423c8722c9eac061d249acd1e03c8b8d7682232503e3b287e2",
+        "view5.npy": "2310f799e89adacb1569ce807dca83242fab4f1a0ca62b4cc765ac80aca62132",
+        "view6.npy": "75a52e95139c4501445bc43c9d37803cf395016f1e04ffd28979141c347832a6",
+        "partialY.npy": "d505a466df5475a708a8f366f83d6dbcf8eea019e39c56b7045a39336a05e387",
+        "true_labels.npy": "3ed441e994fc31ebc6698b584e0c339185f346ac6c14028bef7733bfa1c9751b"
+      },
+      "paths": {
+        "view1.npy": "Mfeat/view1.npy",
+        "view2.npy": "Mfeat/view2.npy",
+        "view3.npy": "Mfeat/view3.npy",
+        "view4.npy": "Mfeat/view4.npy",
+        "view5.npy": "Mfeat/view5.npy",
+        "view6.npy": "Mfeat/view6.npy",
+        "partialY.npy": "Mfeat/candidates/r1_p0.5.npy",
+        "true_labels.npy": "Mfeat/true_labels.npy"
+      }
+    },
+    {
+      "id": 26,
+      "table": "III",
+      "dataset": "Mfeat",
+      "r": 2,
+      "p": 0.3,
+      "n": 2000,
+      "views": 6,
+      "dimensions": [
+        216,
+        76,
+        64,
+        6,
+        240,
+        47
+      ],
+      "concat_dimensions": 649,
+      "classes": 10,
+      "n_ambiguous": 600,
+      "min_class_count": 200,
+      "feature_bytes": 5192768,
+      "files": {
+        "view1.npy": "92a71466dbd801187a54949d4e9c2516cf05f07ef7e65359d974c2ebaf3045bb",
+        "view2.npy": "ab285cfd2c514a731a6f4ea0ac5eeea23e9100de22b8a2177dd18adb1ba2f3ed",
+        "view3.npy": "aa510e8386d35fee09acd0f0fbd5d1823f248dcd3df8a43fa21c390070b81e4f",
+        "view4.npy": "7283a831a9e2b6423c8722c9eac061d249acd1e03c8b8d7682232503e3b287e2",
+        "view5.npy": "2310f799e89adacb1569ce807dca83242fab4f1a0ca62b4cc765ac80aca62132",
+        "view6.npy": "75a52e95139c4501445bc43c9d37803cf395016f1e04ffd28979141c347832a6",
+        "partialY.npy": "8b3bd00c5daa500a331f28f5681759d746811ebf1a1a481e6e4709345596581f",
+        "true_labels.npy": "3ed441e994fc31ebc6698b584e0c339185f346ac6c14028bef7733bfa1c9751b"
+      },
+      "paths": {
+        "view1.npy": "Mfeat/view1.npy",
+        "view2.npy": "Mfeat/view2.npy",
+        "view3.npy": "Mfeat/view3.npy",
+        "view4.npy": "Mfeat/view4.npy",
+        "view5.npy": "Mfeat/view5.npy",
+        "view6.npy": "Mfeat/view6.npy",
+        "partialY.npy": "Mfeat/candidates/r2_p0.3.npy",
+        "true_labels.npy": "Mfeat/true_labels.npy"
+      }
+    },
+    {
+      "id": 27,
+      "table": "III",
+      "dataset": "Mfeat",
+      "r": 2,
+      "p": 0.5,
+      "n": 2000,
+      "views": 6,
+      "dimensions": [
+        216,
+        76,
+        64,
+        6,
+        240,
+        47
+      ],
+      "concat_dimensions": 649,
+      "classes": 10,
+      "n_ambiguous": 1000,
+      "min_class_count": 200,
+      "feature_bytes": 5192768,
+      "files": {
+        "view1.npy": "92a71466dbd801187a54949d4e9c2516cf05f07ef7e65359d974c2ebaf3045bb",
+        "view2.npy": "ab285cfd2c514a731a6f4ea0ac5eeea23e9100de22b8a2177dd18adb1ba2f3ed",
+        "view3.npy": "aa510e8386d35fee09acd0f0fbd5d1823f248dcd3df8a43fa21c390070b81e4f",
+        "view4.npy": "7283a831a9e2b6423c8722c9eac061d249acd1e03c8b8d7682232503e3b287e2",
+        "view5.npy": "2310f799e89adacb1569ce807dca83242fab4f1a0ca62b4cc765ac80aca62132",
+        "view6.npy": "75a52e95139c4501445bc43c9d37803cf395016f1e04ffd28979141c347832a6",
+        "partialY.npy": "1f9c0b55aa5a7460a23c517596da87730eb598cf16c50c3f866f01732ecdf32c",
+        "true_labels.npy": "3ed441e994fc31ebc6698b584e0c339185f346ac6c14028bef7733bfa1c9751b"
+      },
+      "paths": {
+        "view1.npy": "Mfeat/view1.npy",
+        "view2.npy": "Mfeat/view2.npy",
+        "view3.npy": "Mfeat/view3.npy",
+        "view4.npy": "Mfeat/view4.npy",
+        "view5.npy": "Mfeat/view5.npy",
+        "view6.npy": "Mfeat/view6.npy",
+        "partialY.npy": "Mfeat/candidates/r2_p0.5.npy",
+        "true_labels.npy": "Mfeat/true_labels.npy"
+      }
+    },
+    {
+      "id": 28,
+      "table": "III",
+      "dataset": "Mfeat",
+      "r": 3,
+      "p": 0.3,
+      "n": 2000,
+      "views": 6,
+      "dimensions": [
+        216,
+        76,
+        64,
+        6,
+        240,
+        47
+      ],
+      "concat_dimensions": 649,
+      "classes": 10,
+      "n_ambiguous": 600,
+      "min_class_count": 200,
+      "feature_bytes": 5192768,
+      "files": {
+        "view1.npy": "92a71466dbd801187a54949d4e9c2516cf05f07ef7e65359d974c2ebaf3045bb",
+        "view2.npy": "ab285cfd2c514a731a6f4ea0ac5eeea23e9100de22b8a2177dd18adb1ba2f3ed",
+        "view3.npy": "aa510e8386d35fee09acd0f0fbd5d1823f248dcd3df8a43fa21c390070b81e4f",
+        "view4.npy": "7283a831a9e2b6423c8722c9eac061d249acd1e03c8b8d7682232503e3b287e2",
+        "view5.npy": "2310f799e89adacb1569ce807dca83242fab4f1a0ca62b4cc765ac80aca62132",
+        "view6.npy": "75a52e95139c4501445bc43c9d37803cf395016f1e04ffd28979141c347832a6",
+        "partialY.npy": "a22109131ddcff20842b6e5f7d0ddcc77e7666085dab1ffe05a180553eef033f",
+        "true_labels.npy": "3ed441e994fc31ebc6698b584e0c339185f346ac6c14028bef7733bfa1c9751b"
+      },
+      "paths": {
+        "view1.npy": "Mfeat/view1.npy",
+        "view2.npy": "Mfeat/view2.npy",
+        "view3.npy": "Mfeat/view3.npy",
+        "view4.npy": "Mfeat/view4.npy",
+        "view5.npy": "Mfeat/view5.npy",
+        "view6.npy": "Mfeat/view6.npy",
+        "partialY.npy": "Mfeat/candidates/r3_p0.3.npy",
+        "true_labels.npy": "Mfeat/true_labels.npy"
+      }
+    },
+    {
+      "id": 29,
+      "table": "III",
+      "dataset": "Mfeat",
+      "r": 3,
+      "p": 0.5,
+      "n": 2000,
+      "views": 6,
+      "dimensions": [
+        216,
+        76,
+        64,
+        6,
+        240,
+        47
+      ],
+      "concat_dimensions": 649,
+      "classes": 10,
+      "n_ambiguous": 1000,
+      "min_class_count": 200,
+      "feature_bytes": 5192768,
+      "files": {
+        "view1.npy": "92a71466dbd801187a54949d4e9c2516cf05f07ef7e65359d974c2ebaf3045bb",
+        "view2.npy": "ab285cfd2c514a731a6f4ea0ac5eeea23e9100de22b8a2177dd18adb1ba2f3ed",
+        "view3.npy": "aa510e8386d35fee09acd0f0fbd5d1823f248dcd3df8a43fa21c390070b81e4f",
+        "view4.npy": "7283a831a9e2b6423c8722c9eac061d249acd1e03c8b8d7682232503e3b287e2",
+        "view5.npy": "2310f799e89adacb1569ce807dca83242fab4f1a0ca62b4cc765ac80aca62132",
+        "view6.npy": "75a52e95139c4501445bc43c9d37803cf395016f1e04ffd28979141c347832a6",
+        "partialY.npy": "6933f20310a9c17213af7bd3666cbb51ad114ae5675c60b99ec6fc5ad9c6340f",
+        "true_labels.npy": "3ed441e994fc31ebc6698b584e0c339185f346ac6c14028bef7733bfa1c9751b"
+      },
+      "paths": {
+        "view1.npy": "Mfeat/view1.npy",
+        "view2.npy": "Mfeat/view2.npy",
+        "view3.npy": "Mfeat/view3.npy",
+        "view4.npy": "Mfeat/view4.npy",
+        "view5.npy": "Mfeat/view5.npy",
+        "view6.npy": "Mfeat/view6.npy",
+        "partialY.npy": "Mfeat/candidates/r3_p0.5.npy",
+        "true_labels.npy": "Mfeat/true_labels.npy"
+      }
+    },
+    {
+      "id": 30,
+      "table": "III",
+      "dataset": "Scene15",
+      "r": 1,
+      "p": 0.3,
+      "n": 4485,
+      "views": 3,
+      "dimensions": [
+        20,
+        59,
+        40
+      ],
+      "concat_dimensions": 119,
+      "classes": 15,
+      "n_ambiguous": 1345,
+      "min_class_count": 210,
+      "feature_bytes": 2135244,
+      "files": {
+        "view1.npy": "8a6c6c45d62f98a24b7ed177db3c2bca99a2424b00fffff6217d28e9e775ad31",
+        "view2.npy": "5044de3cdad957cc4e8c9b5c6e682fae329c6d279c4505fd5ef6b7282104dbc9",
+        "view3.npy": "ab335fa1efb9267658c2d3819b610a4cebc3be0b28f6c1b6277c7a20c9e2f3fa",
+        "partialY.npy": "e9a7a2eb588894d3a707cc533e866ff5ee49b7aee53c67e16b79d47299e5eec0",
+        "true_labels.npy": "88e6cd6f4ee90c0ca5cc0ae6ea1c4d15a0bc6c262aa09fa05e79b20cc23aab2f"
+      },
+      "paths": {
+        "view1.npy": "Scene15/view1.npy",
+        "view2.npy": "Scene15/view2.npy",
+        "view3.npy": "Scene15/view3.npy",
+        "partialY.npy": "Scene15/candidates/r1_p0.3.npy",
+        "true_labels.npy": "Scene15/true_labels.npy"
+      }
+    },
+    {
+      "id": 31,
+      "table": "III",
+      "dataset": "Scene15",
+      "r": 1,
+      "p": 0.5,
+      "n": 4485,
+      "views": 3,
+      "dimensions": [
+        20,
+        59,
+        40
+      ],
+      "concat_dimensions": 119,
+      "classes": 15,
+      "n_ambiguous": 2242,
+      "min_class_count": 210,
+      "feature_bytes": 2135244,
+      "files": {
+        "view1.npy": "8a6c6c45d62f98a24b7ed177db3c2bca99a2424b00fffff6217d28e9e775ad31",
+        "view2.npy": "5044de3cdad957cc4e8c9b5c6e682fae329c6d279c4505fd5ef6b7282104dbc9",
+        "view3.npy": "ab335fa1efb9267658c2d3819b610a4cebc3be0b28f6c1b6277c7a20c9e2f3fa",
+        "partialY.npy": "0dec8cefe5ff1532c5da033464698fad7ccee2a47ace6fc1319b6e56297e882d",
+        "true_labels.npy": "88e6cd6f4ee90c0ca5cc0ae6ea1c4d15a0bc6c262aa09fa05e79b20cc23aab2f"
+      },
+      "paths": {
+        "view1.npy": "Scene15/view1.npy",
+        "view2.npy": "Scene15/view2.npy",
+        "view3.npy": "Scene15/view3.npy",
+        "partialY.npy": "Scene15/candidates/r1_p0.5.npy",
+        "true_labels.npy": "Scene15/true_labels.npy"
+      }
+    },
+    {
+      "id": 32,
+      "table": "III",
+      "dataset": "Scene15",
+      "r": 2,
+      "p": 0.3,
+      "n": 4485,
+      "views": 3,
+      "dimensions": [
+        20,
+        59,
+        40
+      ],
+      "concat_dimensions": 119,
+      "classes": 15,
+      "n_ambiguous": 1345,
+      "min_class_count": 210,
+      "feature_bytes": 2135244,
+      "files": {
+        "view1.npy": "8a6c6c45d62f98a24b7ed177db3c2bca99a2424b00fffff6217d28e9e775ad31",
+        "view2.npy": "5044de3cdad957cc4e8c9b5c6e682fae329c6d279c4505fd5ef6b7282104dbc9",
+        "view3.npy": "ab335fa1efb9267658c2d3819b610a4cebc3be0b28f6c1b6277c7a20c9e2f3fa",
+        "partialY.npy": "2e6e2799c85b3b51bae479dc1ea06faa3b65c2b164aa2d828e02e5306701ad43",
+        "true_labels.npy": "88e6cd6f4ee90c0ca5cc0ae6ea1c4d15a0bc6c262aa09fa05e79b20cc23aab2f"
+      },
+      "paths": {
+        "view1.npy": "Scene15/view1.npy",
+        "view2.npy": "Scene15/view2.npy",
+        "view3.npy": "Scene15/view3.npy",
+        "partialY.npy": "Scene15/candidates/r2_p0.3.npy",
+        "true_labels.npy": "Scene15/true_labels.npy"
+      }
+    },
+    {
+      "id": 33,
+      "table": "III",
+      "dataset": "Scene15",
+      "r": 2,
+      "p": 0.5,
+      "n": 4485,
+      "views": 3,
+      "dimensions": [
+        20,
+        59,
+        40
+      ],
+      "concat_dimensions": 119,
+      "classes": 15,
+      "n_ambiguous": 2242,
+      "min_class_count": 210,
+      "feature_bytes": 2135244,
+      "files": {
+        "view1.npy": "8a6c6c45d62f98a24b7ed177db3c2bca99a2424b00fffff6217d28e9e775ad31",
+        "view2.npy": "5044de3cdad957cc4e8c9b5c6e682fae329c6d279c4505fd5ef6b7282104dbc9",
+        "view3.npy": "ab335fa1efb9267658c2d3819b610a4cebc3be0b28f6c1b6277c7a20c9e2f3fa",
+        "partialY.npy": "cdc00a3ea3a07fc9cd07239b7bb00f97b345a1834307d48521ef68deae904030",
+        "true_labels.npy": "88e6cd6f4ee90c0ca5cc0ae6ea1c4d15a0bc6c262aa09fa05e79b20cc23aab2f"
+      },
+      "paths": {
+        "view1.npy": "Scene15/view1.npy",
+        "view2.npy": "Scene15/view2.npy",
+        "view3.npy": "Scene15/view3.npy",
+        "partialY.npy": "Scene15/candidates/r2_p0.5.npy",
+        "true_labels.npy": "Scene15/true_labels.npy"
+      }
+    },
+    {
+      "id": 34,
+      "table": "III",
+      "dataset": "Scene15",
+      "r": 3,
+      "p": 0.3,
+      "n": 4485,
+      "views": 3,
+      "dimensions": [
+        20,
+        59,
+        40
+      ],
+      "concat_dimensions": 119,
+      "classes": 15,
+      "n_ambiguous": 1345,
+      "min_class_count": 210,
+      "feature_bytes": 2135244,
+      "files": {
+        "view1.npy": "8a6c6c45d62f98a24b7ed177db3c2bca99a2424b00fffff6217d28e9e775ad31",
+        "view2.npy": "5044de3cdad957cc4e8c9b5c6e682fae329c6d279c4505fd5ef6b7282104dbc9",
+        "view3.npy": "ab335fa1efb9267658c2d3819b610a4cebc3be0b28f6c1b6277c7a20c9e2f3fa",
+        "partialY.npy": "cdc2b9eeeff8594b7d57796a22ac1a1e8a818c75cef5356540c92fdaf8002ed3",
+        "true_labels.npy": "88e6cd6f4ee90c0ca5cc0ae6ea1c4d15a0bc6c262aa09fa05e79b20cc23aab2f"
+      },
+      "paths": {
+        "view1.npy": "Scene15/view1.npy",
+        "view2.npy": "Scene15/view2.npy",
+        "view3.npy": "Scene15/view3.npy",
+        "partialY.npy": "Scene15/candidates/r3_p0.3.npy",
+        "true_labels.npy": "Scene15/true_labels.npy"
+      }
+    },
+    {
+      "id": 35,
+      "table": "III",
+      "dataset": "Scene15",
+      "r": 3,
+      "p": 0.5,
+      "n": 4485,
+      "views": 3,
+      "dimensions": [
+        20,
+        59,
+        40
+      ],
+      "concat_dimensions": 119,
+      "classes": 15,
+      "n_ambiguous": 2242,
+      "min_class_count": 210,
+      "feature_bytes": 2135244,
+      "files": {
+        "view1.npy": "8a6c6c45d62f98a24b7ed177db3c2bca99a2424b00fffff6217d28e9e775ad31",
+        "view2.npy": "5044de3cdad957cc4e8c9b5c6e682fae329c6d279c4505fd5ef6b7282104dbc9",
+        "view3.npy": "ab335fa1efb9267658c2d3819b610a4cebc3be0b28f6c1b6277c7a20c9e2f3fa",
+        "partialY.npy": "4d5a49f341ebeffa8b0b7b02d9d0aa28299e050dd1e2bfae740c5a1c53bd08e0",
+        "true_labels.npy": "88e6cd6f4ee90c0ca5cc0ae6ea1c4d15a0bc6c262aa09fa05e79b20cc23aab2f"
+      },
+      "paths": {
+        "view1.npy": "Scene15/view1.npy",
+        "view2.npy": "Scene15/view2.npy",
+        "view3.npy": "Scene15/view3.npy",
+        "partialY.npy": "Scene15/candidates/r3_p0.5.npy",
+        "true_labels.npy": "Scene15/true_labels.npy"
+      }
+    },
+    {
+      "id": 36,
+      "table": "IV",
+      "dataset": "Lostnew",
+      "views": 2,
+      "n": 1122,
+      "dimensions": [
+        200,
+        59
+      ],
+      "concat_dimensions": 259,
+      "classes": 16,
+      "n_ambiguous": 1055,
+      "min_class_count": 18,
+      "feature_bytes": 1162648,
+      "files": {
+        "view1.npy": "5f95e48a705e93e0f4c09b1be9b197e299e9be94a0cca93ff9eb383902c809f9",
+        "view2.npy": "5c3537b132bc4b63ad035a2c865120b10bf602a089f4663aa9644f4cc9d04c07",
+        "partialY.npy": "f753a7d9d9ab5591653ef3d33dd89fc69d4df89e885c3b64f421121cacc08724",
+        "true_labels.npy": "b971e93f443b654966aa11ae0ba6724feace7bad0054d1e20f387f82f2892d46"
+      },
+      "paths": {
+        "view1.npy": "Lostnew/view1.npy",
+        "view2.npy": "Lostnew/view2.npy",
+        "partialY.npy": "Lostnew/partialY.npy",
+        "true_labels.npy": "Lostnew/true_labels.npy"
+      }
+    },
+    {
+      "id": 37,
+      "table": "IV",
+      "dataset": "Lostnew",
+      "views": 3,
+      "n": 1122,
+      "dimensions": [
+        200,
+        59,
+        512
+      ],
+      "concat_dimensions": 771,
+      "classes": 16,
+      "n_ambiguous": 1055,
+      "min_class_count": 18,
+      "feature_bytes": 3460632,
+      "files": {
+        "view1.npy": "5f95e48a705e93e0f4c09b1be9b197e299e9be94a0cca93ff9eb383902c809f9",
+        "view2.npy": "5c3537b132bc4b63ad035a2c865120b10bf602a089f4663aa9644f4cc9d04c07",
+        "view3.npy": "03ffdfa87404e9cf170c0bc0821ad6ab1bbe80cc7ff3014ceaf014c79a32e268",
+        "partialY.npy": "f753a7d9d9ab5591653ef3d33dd89fc69d4df89e885c3b64f421121cacc08724",
+        "true_labels.npy": "b971e93f443b654966aa11ae0ba6724feace7bad0054d1e20f387f82f2892d46"
+      },
+      "paths": {
+        "view1.npy": "Lostnew/view1.npy",
+        "view2.npy": "Lostnew/view2.npy",
+        "view3.npy": "Lostnew/view3.npy",
+        "partialY.npy": "Lostnew/partialY.npy",
+        "true_labels.npy": "Lostnew/true_labels.npy"
+      }
+    },
+    {
+      "id": 38,
+      "table": "IV",
+      "dataset": "Lostnew",
+      "views": 4,
+      "n": 1122,
+      "dimensions": [
+        200,
+        59,
+        512,
+        512
+      ],
+      "concat_dimensions": 1283,
+      "classes": 16,
+      "n_ambiguous": 1055,
+      "min_class_count": 18,
+      "feature_bytes": 5758616,
+      "files": {
+        "view1.npy": "5f95e48a705e93e0f4c09b1be9b197e299e9be94a0cca93ff9eb383902c809f9",
+        "view2.npy": "5c3537b132bc4b63ad035a2c865120b10bf602a089f4663aa9644f4cc9d04c07",
+        "view3.npy": "03ffdfa87404e9cf170c0bc0821ad6ab1bbe80cc7ff3014ceaf014c79a32e268",
+        "view4.npy": "25f3245992f012fbde87b19a853d8bba57d0cc277c7ac251f6b6fab5f884b874",
+        "partialY.npy": "f753a7d9d9ab5591653ef3d33dd89fc69d4df89e885c3b64f421121cacc08724",
+        "true_labels.npy": "b971e93f443b654966aa11ae0ba6724feace7bad0054d1e20f387f82f2892d46"
+      },
+      "paths": {
+        "view1.npy": "Lostnew/view1.npy",
+        "view2.npy": "Lostnew/view2.npy",
+        "view3.npy": "Lostnew/view3.npy",
+        "view4.npy": "Lostnew/view4.npy",
+        "partialY.npy": "Lostnew/partialY.npy",
+        "true_labels.npy": "Lostnew/true_labels.npy"
+      }
+    },
+    {
+      "id": 39,
+      "table": "IV",
+      "dataset": "Lostnew",
+      "views": 5,
+      "n": 1122,
+      "dimensions": [
+        200,
+        59,
+        512,
+        512,
+        1024
+      ],
+      "concat_dimensions": 2307,
+      "classes": 16,
+      "n_ambiguous": 1055,
+      "min_class_count": 18,
+      "feature_bytes": 10354456,
+      "files": {
+        "view1.npy": "5f95e48a705e93e0f4c09b1be9b197e299e9be94a0cca93ff9eb383902c809f9",
+        "view2.npy": "5c3537b132bc4b63ad035a2c865120b10bf602a089f4663aa9644f4cc9d04c07",
+        "view3.npy": "03ffdfa87404e9cf170c0bc0821ad6ab1bbe80cc7ff3014ceaf014c79a32e268",
+        "view4.npy": "25f3245992f012fbde87b19a853d8bba57d0cc277c7ac251f6b6fab5f884b874",
+        "view5.npy": "7fec9c8f0d390314aaea8cf0b529e9adb2ba008b83f4c7d5521601b7740a1fca",
+        "partialY.npy": "f753a7d9d9ab5591653ef3d33dd89fc69d4df89e885c3b64f421121cacc08724",
+        "true_labels.npy": "b971e93f443b654966aa11ae0ba6724feace7bad0054d1e20f387f82f2892d46"
+      },
+      "paths": {
+        "view1.npy": "Lostnew/view1.npy",
+        "view2.npy": "Lostnew/view2.npy",
+        "view3.npy": "Lostnew/view3.npy",
+        "view4.npy": "Lostnew/view4.npy",
+        "view5.npy": "Lostnew/view5.npy",
+        "partialY.npy": "Lostnew/partialY.npy",
+        "true_labels.npy": "Lostnew/true_labels.npy"
+      }
+    },
+    {
+      "id": 40,
+      "table": "IV",
+      "dataset": "Lostnew",
+      "views": 6,
+      "n": 1122,
+      "dimensions": [
+        200,
+        59,
+        512,
+        512,
+        1024,
+        512
+      ],
+      "concat_dimensions": 2819,
+      "classes": 16,
+      "n_ambiguous": 1055,
+      "min_class_count": 18,
+      "feature_bytes": 12652440,
+      "files": {
+        "view1.npy": "5f95e48a705e93e0f4c09b1be9b197e299e9be94a0cca93ff9eb383902c809f9",
+        "view2.npy": "5c3537b132bc4b63ad035a2c865120b10bf602a089f4663aa9644f4cc9d04c07",
+        "view3.npy": "03ffdfa87404e9cf170c0bc0821ad6ab1bbe80cc7ff3014ceaf014c79a32e268",
+        "view4.npy": "25f3245992f012fbde87b19a853d8bba57d0cc277c7ac251f6b6fab5f884b874",
+        "view5.npy": "7fec9c8f0d390314aaea8cf0b529e9adb2ba008b83f4c7d5521601b7740a1fca",
+        "view6.npy": "181218c83b23066540ff926cc243089b03ecba90e42c47bad8b37fa425d65f6c",
+        "partialY.npy": "f753a7d9d9ab5591653ef3d33dd89fc69d4df89e885c3b64f421121cacc08724",
+        "true_labels.npy": "b971e93f443b654966aa11ae0ba6724feace7bad0054d1e20f387f82f2892d46"
+      },
+      "paths": {
+        "view1.npy": "Lostnew/view1.npy",
+        "view2.npy": "Lostnew/view2.npy",
+        "view3.npy": "Lostnew/view3.npy",
+        "view4.npy": "Lostnew/view4.npy",
+        "view5.npy": "Lostnew/view5.npy",
+        "view6.npy": "Lostnew/view6.npy",
+        "partialY.npy": "Lostnew/partialY.npy",
+        "true_labels.npy": "Lostnew/true_labels.npy"
+      }
+    },
+    {
+      "id": 41,
+      "table": "IV",
+      "dataset": "MSRC2new",
+      "views": 2,
+      "n": 1482,
+      "dimensions": [
+        40,
+        54
+      ],
+      "concat_dimensions": 94,
+      "classes": 23,
+      "n_ambiguous": 1352,
+      "min_class_count": 3,
+      "feature_bytes": 557488,
+      "files": {
+        "view1.npy": "97c7e8fe1145c046c1a444afea58466e5ecb2dbb95cc56f86d00456d18af418b",
+        "view2.npy": "7df21ca29c2d153583f19a480f2a98737983b0f4db3cf941aaeeef3692ead781",
+        "partialY.npy": "db70318163e946e728865b83789fc761c6453781bca8c2c8b311445b0cb93394",
+        "true_labels.npy": "5b89b93ddfaf7fbd4e147aa52f053319f7dd952efa235ae2c87ef26bae50eab2"
+      },
+      "paths": {
+        "view1.npy": "MSRC2new/view1.npy",
+        "view2.npy": "MSRC2new/view2.npy",
+        "partialY.npy": "MSRC2new/partialY.npy",
+        "true_labels.npy": "MSRC2new/true_labels.npy"
+      }
+    },
+    {
+      "id": 42,
+      "table": "IV",
+      "dataset": "MSRC2new",
+      "views": 3,
+      "n": 1482,
+      "dimensions": [
+        40,
+        54,
+        59
+      ],
+      "concat_dimensions": 153,
+      "classes": 23,
+      "n_ambiguous": 1352,
+      "min_class_count": 3,
+      "feature_bytes": 907368,
+      "files": {
+        "view1.npy": "97c7e8fe1145c046c1a444afea58466e5ecb2dbb95cc56f86d00456d18af418b",
+        "view2.npy": "7df21ca29c2d153583f19a480f2a98737983b0f4db3cf941aaeeef3692ead781",
+        "view3.npy": "44f42c1e2d19feb1eaac94b862ffd27e75f0c9d637438d0cd364e218bfe3ea3e",
+        "partialY.npy": "db70318163e946e728865b83789fc761c6453781bca8c2c8b311445b0cb93394",
+        "true_labels.npy": "5b89b93ddfaf7fbd4e147aa52f053319f7dd952efa235ae2c87ef26bae50eab2"
+      },
+      "paths": {
+        "view1.npy": "MSRC2new/view1.npy",
+        "view2.npy": "MSRC2new/view2.npy",
+        "view3.npy": "MSRC2new/view3.npy",
+        "partialY.npy": "MSRC2new/partialY.npy",
+        "true_labels.npy": "MSRC2new/true_labels.npy"
+      }
+    },
+    {
+      "id": 43,
+      "table": "IV",
+      "dataset": "MSRC2new",
+      "views": 4,
+      "n": 1482,
+      "dimensions": [
+        40,
+        54,
+        59,
+        32
+      ],
+      "concat_dimensions": 185,
+      "classes": 23,
+      "n_ambiguous": 1352,
+      "min_class_count": 3,
+      "feature_bytes": 1097192,
+      "files": {
+        "view1.npy": "97c7e8fe1145c046c1a444afea58466e5ecb2dbb95cc56f86d00456d18af418b",
+        "view2.npy": "7df21ca29c2d153583f19a480f2a98737983b0f4db3cf941aaeeef3692ead781",
+        "view3.npy": "44f42c1e2d19feb1eaac94b862ffd27e75f0c9d637438d0cd364e218bfe3ea3e",
+        "view4.npy": "387502f44bc0b0cb9cf46bd94c8afdfbe35ba62c5a2d6c7e49af4ab765115bdf",
+        "partialY.npy": "db70318163e946e728865b83789fc761c6453781bca8c2c8b311445b0cb93394",
+        "true_labels.npy": "5b89b93ddfaf7fbd4e147aa52f053319f7dd952efa235ae2c87ef26bae50eab2"
+      },
+      "paths": {
+        "view1.npy": "MSRC2new/view1.npy",
+        "view2.npy": "MSRC2new/view2.npy",
+        "view3.npy": "MSRC2new/view3.npy",
+        "view4.npy": "MSRC2new/view4.npy",
+        "partialY.npy": "MSRC2new/partialY.npy",
+        "true_labels.npy": "MSRC2new/true_labels.npy"
+      }
+    },
+    {
+      "id": 44,
+      "table": "IV",
+      "dataset": "MSRC2new",
+      "views": 5,
+      "n": 1482,
+      "dimensions": [
+        40,
+        54,
+        59,
+        32,
+        54
+      ],
+      "concat_dimensions": 239,
+      "classes": 23,
+      "n_ambiguous": 1352,
+      "min_class_count": 3,
+      "feature_bytes": 1417432,
+      "files": {
+        "view1.npy": "97c7e8fe1145c046c1a444afea58466e5ecb2dbb95cc56f86d00456d18af418b",
+        "view2.npy": "7df21ca29c2d153583f19a480f2a98737983b0f4db3cf941aaeeef3692ead781",
+        "view3.npy": "44f42c1e2d19feb1eaac94b862ffd27e75f0c9d637438d0cd364e218bfe3ea3e",
+        "view4.npy": "387502f44bc0b0cb9cf46bd94c8afdfbe35ba62c5a2d6c7e49af4ab765115bdf",
+        "view5.npy": "4e17685fe2ed3127d89b9b4acb6ba9c1b309d4ac4b993596f3712187af77ae19",
+        "partialY.npy": "db70318163e946e728865b83789fc761c6453781bca8c2c8b311445b0cb93394",
+        "true_labels.npy": "5b89b93ddfaf7fbd4e147aa52f053319f7dd952efa235ae2c87ef26bae50eab2"
+      },
+      "paths": {
+        "view1.npy": "MSRC2new/view1.npy",
+        "view2.npy": "MSRC2new/view2.npy",
+        "view3.npy": "MSRC2new/view3.npy",
+        "view4.npy": "MSRC2new/view4.npy",
+        "view5.npy": "MSRC2new/view5.npy",
+        "partialY.npy": "MSRC2new/partialY.npy",
+        "true_labels.npy": "MSRC2new/true_labels.npy"
+      }
+    },
+    {
+      "id": 45,
+      "table": "IV",
+      "dataset": "MSRC2new",
+      "views": 6,
+      "n": 1482,
+      "dimensions": [
+        40,
+        54,
+        59,
+        32,
+        54,
+        324
+      ],
+      "concat_dimensions": 563,
+      "classes": 23,
+      "n_ambiguous": 1352,
+      "min_class_count": 3,
+      "feature_bytes": 3338232,
+      "files": {
+        "view1.npy": "97c7e8fe1145c046c1a444afea58466e5ecb2dbb95cc56f86d00456d18af418b",
+        "view2.npy": "7df21ca29c2d153583f19a480f2a98737983b0f4db3cf941aaeeef3692ead781",
+        "view3.npy": "44f42c1e2d19feb1eaac94b862ffd27e75f0c9d637438d0cd364e218bfe3ea3e",
+        "view4.npy": "387502f44bc0b0cb9cf46bd94c8afdfbe35ba62c5a2d6c7e49af4ab765115bdf",
+        "view5.npy": "4e17685fe2ed3127d89b9b4acb6ba9c1b309d4ac4b993596f3712187af77ae19",
+        "view6.npy": "aa953bbaa3df5bf3043c7723c82eb2a0e679b452d9c9a61f033f970b3fd078ad",
+        "partialY.npy": "db70318163e946e728865b83789fc761c6453781bca8c2c8b311445b0cb93394",
+        "true_labels.npy": "5b89b93ddfaf7fbd4e147aa52f053319f7dd952efa235ae2c87ef26bae50eab2"
+      },
+      "paths": {
+        "view1.npy": "MSRC2new/view1.npy",
+        "view2.npy": "MSRC2new/view2.npy",
+        "view3.npy": "MSRC2new/view3.npy",
+        "view4.npy": "MSRC2new/view4.npy",
+        "view5.npy": "MSRC2new/view5.npy",
+        "view6.npy": "MSRC2new/view6.npy",
+        "partialY.npy": "MSRC2new/partialY.npy",
+        "true_labels.npy": "MSRC2new/true_labels.npy"
+      }
+    },
+    {
+      "id": 46,
+      "table": "IV",
+      "dataset": "WhichDog",
+      "views": 2,
+      "n": 400,
+      "dimensions": [
+        768,
+        2048
+      ],
+      "concat_dimensions": 2816,
+      "classes": 32,
+      "n_ambiguous": 372,
+      "min_class_count": 7,
+      "feature_bytes": 4505856,
+      "files": {
+        "view1.npy": "b558388ee6df2d1df2f3fdb0f6aaadd56bc270f5d644064c6a6c7a7d4fca3df3",
+        "view2.npy": "d6dc0ed3f66602eb328ab699bb1caa1572783b190440f944c99466e185a92d4d",
+        "partialY.npy": "b052c842aec930d5232993ac9e45e113dd3480ee4ed533bb3df1cb9589a8f8ea",
+        "true_labels.npy": "e4b2f96b3f8f95b92753ac08e1c339a02712acc5f9f23a2d654a540f8295d080"
+      },
+      "paths": {
+        "view1.npy": "WhichDog/view1.npy",
+        "view2.npy": "WhichDog/view2.npy",
+        "partialY.npy": "WhichDog/partialY.npy",
+        "true_labels.npy": "WhichDog/true_labels.npy"
+      }
+    },
+    {
+      "id": 47,
+      "table": "IV",
+      "dataset": "WhichDog",
+      "views": 3,
+      "n": 400,
+      "dimensions": [
+        768,
+        2048,
+        1280
+      ],
+      "concat_dimensions": 4096,
+      "classes": 32,
+      "n_ambiguous": 372,
+      "min_class_count": 7,
+      "feature_bytes": 6553984,
+      "files": {
+        "view1.npy": "b558388ee6df2d1df2f3fdb0f6aaadd56bc270f5d644064c6a6c7a7d4fca3df3",
+        "view2.npy": "d6dc0ed3f66602eb328ab699bb1caa1572783b190440f944c99466e185a92d4d",
+        "view3.npy": "a6072bc641674e3bcb435e0b129499bb5855b5f2cc616c5b73cccf8cf0ec623b",
+        "partialY.npy": "b052c842aec930d5232993ac9e45e113dd3480ee4ed533bb3df1cb9589a8f8ea",
+        "true_labels.npy": "e4b2f96b3f8f95b92753ac08e1c339a02712acc5f9f23a2d654a540f8295d080"
+      },
+      "paths": {
+        "view1.npy": "WhichDog/view1.npy",
+        "view2.npy": "WhichDog/view2.npy",
+        "view3.npy": "WhichDog/view3.npy",
+        "partialY.npy": "WhichDog/partialY.npy",
+        "true_labels.npy": "WhichDog/true_labels.npy"
+      }
+    },
+    {
+      "id": 48,
+      "table": "IV",
+      "dataset": "WhichDog",
+      "views": 4,
+      "n": 400,
+      "dimensions": [
+        768,
+        2048,
+        1280,
+        1024
+      ],
+      "concat_dimensions": 5120,
+      "classes": 32,
+      "n_ambiguous": 372,
+      "min_class_count": 7,
+      "feature_bytes": 8192512,
+      "files": {
+        "view1.npy": "b558388ee6df2d1df2f3fdb0f6aaadd56bc270f5d644064c6a6c7a7d4fca3df3",
+        "view2.npy": "d6dc0ed3f66602eb328ab699bb1caa1572783b190440f944c99466e185a92d4d",
+        "view3.npy": "a6072bc641674e3bcb435e0b129499bb5855b5f2cc616c5b73cccf8cf0ec623b",
+        "view4.npy": "e3d82e1958b6be364e2fc37d1e0c6a1802b7dab5939337918760f7faf353ae67",
+        "partialY.npy": "b052c842aec930d5232993ac9e45e113dd3480ee4ed533bb3df1cb9589a8f8ea",
+        "true_labels.npy": "e4b2f96b3f8f95b92753ac08e1c339a02712acc5f9f23a2d654a540f8295d080"
+      },
+      "paths": {
+        "view1.npy": "WhichDog/view1.npy",
+        "view2.npy": "WhichDog/view2.npy",
+        "view3.npy": "WhichDog/view3.npy",
+        "view4.npy": "WhichDog/view4.npy",
+        "partialY.npy": "WhichDog/partialY.npy",
+        "true_labels.npy": "WhichDog/true_labels.npy"
+      }
+    },
+    {
+      "id": 49,
+      "table": "IV",
+      "dataset": "WhichDog",
+      "views": 5,
+      "n": 400,
+      "dimensions": [
+        768,
+        2048,
+        1280,
+        1024,
+        2048
+      ],
+      "concat_dimensions": 7168,
+      "classes": 32,
+      "n_ambiguous": 372,
+      "min_class_count": 7,
+      "feature_bytes": 11469440,
+      "files": {
+        "view1.npy": "b558388ee6df2d1df2f3fdb0f6aaadd56bc270f5d644064c6a6c7a7d4fca3df3",
+        "view2.npy": "d6dc0ed3f66602eb328ab699bb1caa1572783b190440f944c99466e185a92d4d",
+        "view3.npy": "a6072bc641674e3bcb435e0b129499bb5855b5f2cc616c5b73cccf8cf0ec623b",
+        "view4.npy": "e3d82e1958b6be364e2fc37d1e0c6a1802b7dab5939337918760f7faf353ae67",
+        "view5.npy": "08ee3b6b60be1a45651402913a171a9884ef7de4158d61d24b7cae7e603d7635",
+        "partialY.npy": "b052c842aec930d5232993ac9e45e113dd3480ee4ed533bb3df1cb9589a8f8ea",
+        "true_labels.npy": "e4b2f96b3f8f95b92753ac08e1c339a02712acc5f9f23a2d654a540f8295d080"
+      },
+      "paths": {
+        "view1.npy": "WhichDog/view1.npy",
+        "view2.npy": "WhichDog/view2.npy",
+        "view3.npy": "WhichDog/view3.npy",
+        "view4.npy": "WhichDog/view4.npy",
+        "view5.npy": "WhichDog/view5.npy",
+        "partialY.npy": "WhichDog/partialY.npy",
+        "true_labels.npy": "WhichDog/true_labels.npy"
+      }
+    },
+    {
+      "id": 50,
+      "table": "IV",
+      "dataset": "WhichDog",
+      "views": 6,
+      "n": 400,
+      "dimensions": [
+        768,
+        2048,
+        1280,
+        1024,
+        2048,
+        960
+      ],
+      "concat_dimensions": 8128,
+      "classes": 32,
+      "n_ambiguous": 372,
+      "min_class_count": 7,
+      "feature_bytes": 13005568,
+      "files": {
+        "view1.npy": "b558388ee6df2d1df2f3fdb0f6aaadd56bc270f5d644064c6a6c7a7d4fca3df3",
+        "view2.npy": "d6dc0ed3f66602eb328ab699bb1caa1572783b190440f944c99466e185a92d4d",
+        "view3.npy": "a6072bc641674e3bcb435e0b129499bb5855b5f2cc616c5b73cccf8cf0ec623b",
+        "view4.npy": "e3d82e1958b6be364e2fc37d1e0c6a1802b7dab5939337918760f7faf353ae67",
+        "view5.npy": "08ee3b6b60be1a45651402913a171a9884ef7de4158d61d24b7cae7e603d7635",
+        "view6.npy": "3012d668b51ee2008561433df61790f853c8f34d04a4181b322dc8a3ef8a1e73",
+        "partialY.npy": "b052c842aec930d5232993ac9e45e113dd3480ee4ed533bb3df1cb9589a8f8ea",
+        "true_labels.npy": "e4b2f96b3f8f95b92753ac08e1c339a02712acc5f9f23a2d654a540f8295d080"
+      },
+      "paths": {
+        "view1.npy": "WhichDog/view1.npy",
+        "view2.npy": "WhichDog/view2.npy",
+        "view3.npy": "WhichDog/view3.npy",
+        "view4.npy": "WhichDog/view4.npy",
+        "view5.npy": "WhichDog/view5.npy",
+        "view6.npy": "WhichDog/view6.npy",
+        "partialY.npy": "WhichDog/partialY.npy",
+        "true_labels.npy": "WhichDog/true_labels.npy"
+      }
+    },
+    {
+      "id": 51,
+      "table": "IV",
+      "dataset": "YahooNews50",
+      "views": 2,
+      "n": 5765,
+      "dimensions": [
+        469,
+        200
+      ],
+      "concat_dimensions": 669,
+      "classes": 65,
+      "n_ambiguous": 1961,
+      "min_class_count": 3,
+      "feature_bytes": 30854536,
+      "files": {
+        "view1.npy": "df6c9e74897509d9deb4dbd6e566fb2c2600025e64a4dace9471ec9d66f3636e",
+        "view2.npy": "70a1caee9bc3d35c9876ed6441a6691d1f34feb8abd45b199c5354832b6e89c3",
+        "partialY.npy": "be8bc10b187ac17b22f8cba10cfeedabdc4da9101140f049514283e365e9f263",
+        "true_labels.npy": "0e9ebeedf6c0a6bf231945e6607295166dc37e67848efb7eca8b112ab264d61d"
+      },
+      "paths": {
+        "view1.npy": "YahooNews50/view1.npy",
+        "view2.npy": "YahooNews50/view2.npy",
+        "partialY.npy": "YahooNews50/partialY.npy",
+        "true_labels.npy": "YahooNews50/true_labels.npy"
+      }
+    },
+    {
+      "id": 52,
+      "table": "IV",
+      "dataset": "YahooNews50",
+      "views": 3,
+      "n": 5765,
+      "dimensions": [
+        469,
+        200,
+        59
+      ],
+      "concat_dimensions": 728,
+      "classes": 65,
+      "n_ambiguous": 1961,
+      "min_class_count": 3,
+      "feature_bytes": 33575744,
+      "files": {
+        "view1.npy": "df6c9e74897509d9deb4dbd6e566fb2c2600025e64a4dace9471ec9d66f3636e",
+        "view2.npy": "70a1caee9bc3d35c9876ed6441a6691d1f34feb8abd45b199c5354832b6e89c3",
+        "view3.npy": "8d846b8cb64f7fda51303e6569231ee73445ac56bb8540f2dcd1f29e83fbe66b",
+        "partialY.npy": "be8bc10b187ac17b22f8cba10cfeedabdc4da9101140f049514283e365e9f263",
+        "true_labels.npy": "0e9ebeedf6c0a6bf231945e6607295166dc37e67848efb7eca8b112ab264d61d"
+      },
+      "paths": {
+        "view1.npy": "YahooNews50/view1.npy",
+        "view2.npy": "YahooNews50/view2.npy",
+        "view3.npy": "YahooNews50/view3.npy",
+        "partialY.npy": "YahooNews50/partialY.npy",
+        "true_labels.npy": "YahooNews50/true_labels.npy"
+      }
+    },
+    {
+      "id": 53,
+      "table": "IV",
+      "dataset": "YahooNews100",
+      "views": 2,
+      "n": 3793,
+      "dimensions": [
+        412,
+        200
+      ],
+      "concat_dimensions": 612,
+      "classes": 21,
+      "n_ambiguous": 1043,
+      "min_class_count": 19,
+      "feature_bytes": 9285520,
+      "files": {
+        "view1.npy": "bc02dd6685f412df61bd91240187d7f5d9bdee9f82f4ff40982b3dbb9de0085f",
+        "view2.npy": "8ad3fca6f022d36948bf251ce942d4ba1271d13d336ffd28cfac4a1378f33a58",
+        "partialY.npy": "775a8896e65025db6ea49bbf23da62a15eb288a4f7351d9707a68154f4ae4e4e",
+        "true_labels.npy": "566cfdc06145f11713d112a44b1b74ccb6bac7f209d339aedd7eb74dc51eae8b"
+      },
+      "paths": {
+        "view1.npy": "YahooNews100/view1.npy",
+        "view2.npy": "YahooNews100/view2.npy",
+        "partialY.npy": "YahooNews100/partialY.npy",
+        "true_labels.npy": "YahooNews100/true_labels.npy"
+      }
+    },
+    {
+      "id": 54,
+      "table": "IV",
+      "dataset": "YahooNews100",
+      "views": 3,
+      "n": 3793,
+      "dimensions": [
+        200,
+        59,
+        412
+      ],
+      "concat_dimensions": 671,
+      "classes": 21,
+      "n_ambiguous": 1043,
+      "min_class_count": 19,
+      "feature_bytes": 10180796,
+      "files": {
+        "view1.npy": "8ad3fca6f022d36948bf251ce942d4ba1271d13d336ffd28cfac4a1378f33a58",
+        "view2.npy": "613b1de6d1d04965f5fdabe6f83e6c05caaea0bb2c8d91b3bb77cca07519a609",
+        "view3.npy": "bc02dd6685f412df61bd91240187d7f5d9bdee9f82f4ff40982b3dbb9de0085f",
+        "partialY.npy": "775a8896e65025db6ea49bbf23da62a15eb288a4f7351d9707a68154f4ae4e4e",
+        "true_labels.npy": "566cfdc06145f11713d112a44b1b74ccb6bac7f209d339aedd7eb74dc51eae8b"
+      },
+      "paths": {
+        "view1.npy": "YahooNews100/view2.npy",
+        "view2.npy": "YahooNews100/view3.npy",
+        "view3.npy": "YahooNews100/view1.npy",
+        "partialY.npy": "YahooNews100/partialY.npy",
+        "true_labels.npy": "YahooNews100/true_labels.npy"
+      }
+    }
+  ],
+  "outer_folds": 5,
+  "outer_seed": 42,
+  "model_seeds": [
+    43,
+    44,
+    45,
+    46,
+    47
+  ]
+}
