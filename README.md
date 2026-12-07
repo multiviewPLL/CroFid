@@ -50,7 +50,8 @@ data/datasets/Scene15/
 
 Lostnew, MSRC2new, WhichDog, YahooNews50 and YahooNews100 instead contain one `partialY.npy` candidate matrix alongside their views and `true_labels.npy`.
 
-Each view is a finite `n_samples x n_features` matrix. Candidate matrices are binary `n_samples x n_classes` arrays, and `true_labels.npy` is a zero-based integer vector. The manifest records each setting's **ordered input paths**, dimensions and SHA256 hashes. The loader follows that per-setting order, preserving the original experiment's selected views and initialization order. Views are modeled separately. Training receives the training views and candidate labels; ground truth is used for stratified splitting, input checks and held-out scoring.
+Each view is a finite `n_samples x n_features` matrix. Candidate matrices are binary `n_samples x n_classes` arrays, and `true_labels.npy` is a zero-based integer vector. 
+
 
 ## 3. Run the experiments
 
@@ -60,7 +61,7 @@ Each view is a finite `n_samples x n_features` matrix. Candidate matrices are bi
 python demo.py
 ```
 
-This runs **275 fresh fits** with fixed parameters and no hyperparameter search. Each fold runs in an isolated subprocess, with at most one active fit per device. Models and fitted kernels are not reused between folds.
+This runs **275 fresh fits** with fixed parameters and no hyperparameter search. 
 
   
 ## 4. Citation
